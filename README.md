@@ -54,7 +54,8 @@ Note: This is an educational project. Live AWS resources may not remain availabl
 aws-wordpress-production-disasterrecovery/
 │
 ├── architecture/
-│   └── AWS architecture diagrams
+│   └── AWS_Project_Flow.png
+|   └── AWS_WordPress_Architecture.png
 │
 ├── documentation/
 │   ├── production-setup.md
