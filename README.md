@@ -41,6 +41,6 @@ This repository contains architecture diagrams, implementation screenshots, conf
 Note: This is an educational project. Live AWS resources may not remain available after the demonstration period.
 
 #Production_and_Disaster_Recovery_Architecture
-## Architecture Diagram
+## Project Flow Diagram
 
 ![AWS Production and DR Architecture](prod_&_dr_architecture.png)
