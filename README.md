@@ -43,4 +43,4 @@ Note: This is an educational project. Live AWS resources may not remain availabl
 #Production_and_Disaster_Recovery_Architecture
 ## Project Flow Diagram
 
-![AWS Production and DR Architecture](prod_&_dr_architecture.png)
+![AWS Production and DR Project Flow](AWS_Project_Flow.png)
