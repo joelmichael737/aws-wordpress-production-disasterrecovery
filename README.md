@@ -1,5 +1,3 @@
-# aws-wordpress-production-disasterrecovery
-
 # AWS WordPress Production and Disaster Recovery Setup
 
 ## Project Overview
