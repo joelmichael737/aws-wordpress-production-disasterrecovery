@@ -44,3 +44,7 @@ Note: This is an educational project. Live AWS resources may not remain availabl
 ## Project Flow Diagram
 
 ![AWS Production and DR Project Flow](AWS_Project_Flow.png)
+
+## AWS Project Architecture Diagram
+
+![AWS Production and DR Architecture Flow](AWS_WordPress_Architecture.png)
