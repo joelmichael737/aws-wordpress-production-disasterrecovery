@@ -47,3 +47,75 @@ Note: This is an educational project. Live AWS resources may not remain availabl
 ## AWS Project Architecture Diagram
 
 ![AWS Production and DR Architecture Flow](architecture/AWS_WordPress_Architecture.png)
+
+## Repository Structure
+
+```text
+aws-wordpress-production-disasterrecovery/
+│
+├── architecture/
+│   └── AWS architecture diagrams
+│
+├── documentation/
+│   ├── production-setup.md
+│   ├── disaster-recovery-setup.md
+│   ├── ssl-configuration.md
+│   └── environment-synchronization.md
+│
+├── screenshots/
+│   └── AWS implementation screenshots
+│
+├── scripts/
+│   ├── wordpress-installation.sh
+│   ├── production-https-config.sh
+│   ├── dr-https-config.sh
+│   └── s3-sync-cron.sh
+│
+└── README.md
+```
+
+## Website Environments
+
+| Environment | Domain |
+|---|---|
+| Production | https://joelcloud.co.in |
+| Disaster Recovery | https://dr.joelcloud.co.in |
+
+*Availability depends on the status of the deployed AWS resources.*
+
+## Synchronization Strategy
+
+Amazon S3 is used to synchronize WordPress application files and media uploads between the Production and DR environments.
+
+- Production uploads and website files are synchronized to separate S3 buckets.
+- DR retrieves the synchronized files from S3.
+- Linux cron jobs schedule synchronization every two minutes.
+- The `wp-config.php` file is excluded from code synchronization to preserve environment-specific database settings.
+
+**Note:** This implementation synchronizes website files and media. Database replication and automatic database failover are not implemented.
+
+## Security Considerations
+
+- HTTPS is configured using AWS Certificate Manager.
+- IAM roles are used to provide AWS access to EC2 instances.
+- Database access should be restricted to authorized application resources.
+- Credentials and private keys must not be committed to GitHub.
+
+## Project Limitations
+
+- File synchronization is scheduled, not real-time.
+- Database synchronization is not configured.
+- Automatic failover between Production and DR is not implemented.
+- Recovery time depends on the availability and configuration of AWS resources.
+
+## Project Documentation
+
+Detailed implementation steps, configuration scripts, architecture diagrams and screenshots are available in the folders above.
+
+## Demonstration
+
+A project walkthrough video can be added here.
+
+---
+
+**Developed as an AWS Cloud Infrastructure and Disaster Recovery learning project.**
