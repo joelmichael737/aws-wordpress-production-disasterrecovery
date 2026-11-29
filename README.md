@@ -39,3 +39,8 @@ The main objective is to configure a reliable WordPress hosting environment, sec
 This repository contains architecture diagrams, implementation screenshots, configuration scripts and project documentation.
 
 Note: This is an educational project. Live AWS resources may not remain available after the demonstration period.
+
+#Production_and_Disaster_Recovery_Architecture
+## Architecture Diagram
+
+![AWS Production and DR Architecture]()
