@@ -113,9 +113,19 @@ Amazon S3 is used to synchronize WordPress application files and media uploads b
 
 Detailed implementation steps, configuration scripts, architecture diagrams and screenshots are available in the folders above.
 
-## Demonstration
+## Project Demonstration Videos
 
-A project walkthrough video can be added here.
+### 1. WordPress Production & Disaster Recovery Website
+
+Demonstration of the working WordPress Production and DR websites hosted on AWS.
+
+[Watch / Download Website Demonstration](videos/AWS_WordPress_Prod_&_Dr_Project.mp4)
+
+### 2. AWS Services Used in the Project
+
+Demonstration of the AWS services and active infrastructure resources used in this project.
+
+[Watch / Download AWS Services Demonstration](videos/AWS_Services_Used_For_Project.mp4)
 
 ---
 
