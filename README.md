@@ -72,6 +72,9 @@ aws-wordpress-production-disasterrecovery/
 │   ├── dr-https-config.sh
 │   └── s3-sync-cron.sh
 │
+│── videos/
+│   ├── AWS_Services_Used_For_Project.mp4
+│   └── AWS_WordPress_Prod_&_Dr_Project.mp4
 └── README.md
 ```
 
